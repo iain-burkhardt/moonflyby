@@ -57,7 +57,7 @@ sites = {
     'Wallops Flight Facility, Virginia',                      37.8337,  -75.4879,    3
     'Kodiak Launch Complex (Pacific Spaceport), Alaska',      57.4352, -152.3398,   12
     'SpaceX Starbase, Texas',                                 25.9972,  -97.1560,    2
-    'Blue Origin Launch Site, Texas',                         31.4228, -104.7580, 1350
+    'Blue Origin Launch Site, Texas',                         31.4228, -104.7580, 1120
     'Spaceport America, New Mexico',                          32.9904, -106.9750, 1401
     'Mojave Air and Space Port, California',                  35.0594, -118.1517,  855
 };
